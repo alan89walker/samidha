@@ -1,228 +1,383 @@
-/* =====================================================
-   SpacECE & Samidha Website — script.js
-   ===================================================== */
-
-document.addEventListener('DOMContentLoaded', () => {
-
-  // ---- 1. NAVBAR SCROLL STATE ----
-  const nav = document.getElementById('mainNav');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 40);
-  });
-
-  // ---- 2. ACTIVE NAV LINK ON SCROLL ----
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
-
-  const activateLink = () => {
-    let current = '';
-    sections.forEach(sec => {
-      if (window.scrollY >= sec.offsetTop - 120) {
-        current = sec.getAttribute('id');
-      }
-    });
-    navLinks.forEach(link => {
-      link.classList.remove('active-link');
-      if (link.getAttribute('href') === '#' + current) {
-        link.classList.add('active-link');
-      }
-    });
-  };
-  window.addEventListener('scroll', activateLink, { passive: true });
-
-  // ---- 3. SCROLL-TRIGGERED FADE-UP ANIMATIONS ----
-  const fadeEls = document.querySelectorAll('.fade-up');
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-      }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-  fadeEls.forEach(el => observer.observe(el));
-
-  // ---- 4. SMOOTH SCROLL FOR NAV LINKS ----
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', (e) => {
-      const target = document.querySelector(anchor.getAttribute('href'));
-      if (target) {
-        e.preventDefault();
-        const navHeight = nav.offsetHeight;
-        const top = target.getBoundingClientRect().top + window.scrollY - navHeight;
-        window.scrollTo({ top, behavior: 'smooth' });
-
-        // Close mobile menu if open
-        const collapse = document.querySelector('.navbar-collapse.show');
-        if (collapse) {
-          const bsCollapse = bootstrap.Collapse.getInstance(collapse);
-          if (bsCollapse) bsCollapse.hide();
-        }
-      }
-    });
-  });
-
-  // ---- 5. CONTACT FORM SUBMIT ----
-  const form = document.getElementById('contactForm');
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const btn = form.querySelector('.btn-submit');
-      const original = btn.innerHTML;
-      btn.innerHTML = '<i class="fas fa-check me-2"></i> Message Sent!';
-      btn.style.background = '#7DC244';
-      btn.disabled = true;
-      setTimeout(() => {
-        btn.innerHTML = original;
-        btn.style.background = '';
-        btn.disabled = false;
-        form.reset();
-      }, 3000);
-    });
-  }
-
-  // ---- 6. NEWSLETTER FORM ----
-  const newsletter = document.querySelector('.footer-newsletter');
-  if (newsletter) {
-    newsletter.querySelector('button').addEventListener('click', () => {
-      const input = newsletter.querySelector('input');
-      if (input.value && input.value.includes('@')) {
-        const btn = newsletter.querySelector('button');
-        btn.innerHTML = '<i class="fas fa-check"></i>';
-        setTimeout(() => {
-          btn.innerHTML = '<i class="fas fa-arrow-right"></i>';
-          input.value = '';
-        }, 2500);
-      }
-    });
-  }
-
-  // ---- 7. GALLERY HOVER — SUBTLE PARALLAX ----
-  const galleryItems = document.querySelectorAll('.g-item');
-  galleryItems.forEach(item => {
-    item.addEventListener('mousemove', (e) => {
-      const rect = item.getBoundingClientRect();
-      const x = ((e.clientX - rect.left) / rect.width - 0.5) * 8;
-      const y = ((e.clientY - rect.top) / rect.height - 0.5) * 8;
-      item.style.transform = `scale(1.03) rotateY(${x}deg) rotateX(${-y}deg)`;
-    });
-    item.addEventListener('mouseleave', () => {
-      item.style.transform = '';
-    });
-  });
-
-  // ---- 8. HERO ENTRY ANIMATION ----
-  // Trigger first fade-ups immediately on load
-  document.querySelectorAll('.hero-content .fade-up').forEach((el, i) => {
-    setTimeout(() => el.classList.add('visible'), 200 + i * 150);
-  });
-
-  // ---- 9. HERO IMAGE AUTO SLIDER ----
-  const heroMainImg = document.querySelector('.hero-main-img');
-  const heroSecondaryImg = document.querySelector('.hero-img-secondary img');
-  const heroWrap = document.querySelector('.hero-img-wrap');
-
-  const heroImages = [
-    'img/WhatsApp%20Image%202026-04-13%20at%2011.02.12%20AM.jpeg',
-    'img/WhatsApp%20Image%202026-04-13%20at%2011.02.13%20AM%20%281%29.jpeg',
-    'img/WhatsApp%20Image%202026-04-13%20at%2011.02.13%20AM%20%282%29.jpeg',
-    'img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%2813%29.jpeg',
-    'img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%2814%29.jpeg',
-    'img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%2817%29.jpeg'
+document.addEventListener("DOMContentLoaded", () => {
+  const galleryImages = [
+    "img/WhatsApp Image 2026-04-13 at 11.02.12 AM (1).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.12 AM (2).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.12 AM.jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (1).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (2).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (3).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (4).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (5).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (6).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (7).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM.jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (1).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (10).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (11).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (12).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (13).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (14).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (15).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (16).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (17).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (18).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (19).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (2).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (20).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (21).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (22).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (23).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (24).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (25).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (3).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (4).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (5).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (6).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (7).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (8).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (9).jpeg",
+    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM.jpeg"
   ];
 
-  let heroIndex = 0;
-  let heroTimer = null;
+  const header = document.getElementById("mainNav");
+  const navToggle = document.querySelector(".nav-toggle");
+  const navMenu = document.querySelector(".site-nav");
+  const navLinks = Array.from(document.querySelectorAll(".site-nav a"));
+  const sections = Array.from(document.querySelectorAll("main section[id]"));
+  const galleryRails = document.getElementById("galleryRails");
+  const galleryCount = document.getElementById("galleryCount");
+  const lightbox = document.getElementById("galleryLightbox");
+  const lightboxImage = document.getElementById("lightboxImage");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxClose = document.getElementById("lightboxClose");
 
-  const nextHeroSlide = () => {
-    if (!heroMainImg || !heroSecondaryImg || heroImages.length < 2) return;
+  const toGalleryLabel = (path, index) => {
+    const filename = path.split("/").pop() || `Image ${index + 1}`;
+    const cleaned = filename
+      .replace(/\.[^.]+$/, "")
+      .replace(/[-_]+/g, " ")
+      .replace(/\s*\(\d+\)\s*/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
 
-    heroMainImg.classList.add('is-fading');
-    heroSecondaryImg.classList.add('is-fading');
+    if (/sachin profile/i.test(cleaned)) {
+      return `Founder portrait ${index + 1}`;
+    }
 
-    setTimeout(() => {
-      heroIndex = (heroIndex + 1) % heroImages.length;
-      const secondaryIndex = (heroIndex + 1) % heroImages.length;
-      heroMainImg.src = heroImages[heroIndex];
-      heroSecondaryImg.src = heroImages[secondaryIndex];
-      heroMainImg.classList.remove('is-fading');
-      heroSecondaryImg.classList.remove('is-fading');
-    }, 260);
+    return cleaned ? `Samidha field image ${index + 1}` : `Gallery image ${index + 1}`;
   };
 
-  const startHeroSlider = () => {
-    if (!heroMainImg || !heroSecondaryImg || heroImages.length < 2) return;
-    if (heroTimer) clearInterval(heroTimer);
-    heroTimer = setInterval(nextHeroSlide, 1500);
+  const createGalleryCard = (path, index) => {
+    const button = document.createElement("button");
+    const image = document.createElement("img");
+    const label = toGalleryLabel(path, index);
+
+    button.type = "button";
+    button.className = "gallery-card tilt-card";
+    button.setAttribute("aria-label", `Open ${label}`);
+    button.dataset.image = path;
+    button.dataset.caption = label;
+
+    image.src = path;
+    image.alt = label;
+    image.loading = "lazy";
+
+    button.append(image);
+    return button;
   };
 
-  startHeroSlider();
+  const buildGallery = () => {
+    if (!galleryRails) return;
 
-  if (heroWrap) {
-    heroWrap.addEventListener('mouseenter', () => {
-      if (heroTimer) clearInterval(heroTimer);
+    const railCount = 2;
+    const rails = Array.from({ length: railCount }, () => []);
+
+    galleryImages.forEach((path, index) => {
+      rails[index % railCount].push(path);
     });
-    heroWrap.addEventListener('mouseleave', startHeroSlider);
+
+    rails.forEach((images, railIndex) => {
+      const rail = document.createElement("div");
+      const track = document.createElement("div");
+      const trackImages = images.length > 0 ? images : galleryImages;
+
+      rail.className = "gallery-rail";
+      track.className = `gallery-track${railIndex % 2 === 1 ? " reverse" : ""}`;
+
+      [...trackImages, ...trackImages].forEach((path, imageIndex) => {
+        track.append(createGalleryCard(path, imageIndex));
+      });
+
+      rail.append(track);
+      galleryRails.append(rail);
+    });
+
+    if (galleryCount) {
+      galleryCount.textContent = String(galleryImages.length);
+    }
+  };
+
+  buildGallery();
+
+  const revealItems = document.querySelectorAll(".reveal");
+  const counterItems = document.querySelectorAll("[data-count]");
+  const tiltCards = document.querySelectorAll(".tilt-card");
+  const interactiveSurfaces = document.querySelectorAll(
+    ".stat-card, .mini-card-panel, .accent-card, .community-card, .initiative-card, .impact-card, .story-card, .cta-form, .process-panel, .founder-visual-shell"
+  );
+  const storyCards = Array.from(document.querySelectorAll(".story-card"));
+  const dotButtons = Array.from(document.querySelectorAll(".dot-button"));
+  const form = document.getElementById("contactForm");
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const syncHeaderState = () => {
+    if (!header) return;
+    header.classList.toggle("is-scrolled", window.scrollY > 24);
+  };
+
+  syncHeaderState();
+  window.addEventListener("scroll", syncHeaderState, { passive: true });
+
+  if (navToggle && navMenu) {
+    navToggle.addEventListener("click", () => {
+      const isOpen = navMenu.classList.toggle("is-open");
+      navToggle.setAttribute("aria-expanded", String(isOpen));
+    });
   }
 
-  // ---- 10. COUNTER ANIMATION FOR STATS ----
-  const statNums = document.querySelectorAll('.stat-num');
-  const statObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && !entry.target.dataset.counted) {
-        entry.target.dataset.counted = '1';
-        const rawText = entry.target.textContent;
-        const end = parseInt(rawText.replace(/\D/g, ''));
-        const suffix = rawText.replace(/[0-9]/g, '').trim();
-        animateCount(entry.target, end, suffix);
-      }
+  const closeNavMenu = () => {
+    if (!navMenu || !navToggle) return;
+    navMenu.classList.remove("is-open");
+    navToggle.setAttribute("aria-expanded", "false");
+  };
+
+  navLinks.forEach((link) => {
+    link.addEventListener("click", (event) => {
+      const targetId = link.getAttribute("href");
+      if (!targetId || !targetId.startsWith("#")) return;
+
+      const target = document.querySelector(targetId);
+      if (!target) return;
+
+      event.preventDefault();
+      const offset = header ? header.offsetHeight + 12 : 80;
+      const top = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top, behavior: prefersReducedMotion ? "auto" : "smooth" });
+      closeNavMenu();
     });
-  }, { threshold: 0.6 });
-
-  statNums.forEach(el => statObserver.observe(el));
-
-  function animateCount(el, end, suffix) {
-    const duration = 1200;
-    const step = 16;
-    const steps = Math.floor(duration / step);
-    let current = 0;
-    const increment = end / steps;
-    const timer = setInterval(() => {
-      current += increment;
-      if (current >= end) {
-        el.textContent = end + suffix;
-        clearInterval(timer);
-      } else {
-        el.textContent = Math.floor(current) + suffix;
-      }
-    }, step);
-  }
-
-  // ---- 11. PROGRAMS CARD STAGGER ----
-  const progCards = document.querySelectorAll('.prog-card');
-  const progObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        entry.target.style.transitionDelay = (i % 3) * 0.1 + 's';
-        entry.target.classList.add('visible');
-        progObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-  progCards.forEach(card => {
-    card.classList.add('fade-up');
-    progObserver.observe(card);
   });
 
-  // ---- 12. ACTIVE NAV STYLE ----
-  const styleSheet = document.createElement('style');
-  styleSheet.textContent = `
-    .navbar-nav .active-link {
-      color: var(--amber-dark) !important;
-      background: var(--amber-light) !important;
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.16,
+      rootMargin: "0px 0px -40px 0px",
     }
-  `;
-  document.head.appendChild(styleSheet);
+  );
 
+  revealItems.forEach((item) => {
+    if (prefersReducedMotion) {
+      item.classList.add("in-view");
+    } else {
+      observer.observe(item);
+    }
+  });
+
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const currentId = `#${entry.target.id}`;
+        entry.target.classList.add("section-in-view");
+        navLinks.forEach((link) => {
+          link.classList.toggle("is-active", link.getAttribute("href") === currentId);
+        });
+      });
+    },
+    {
+      threshold: 0.45,
+      rootMargin: "-15% 0px -40% 0px",
+    }
+  );
+
+  sections.forEach((section) => sectionObserver.observe(section));
+
+  const animateCounter = (element) => {
+    const targetValue = Number(element.dataset.count || 0);
+    const suffix = element.textContent.replace(/[0-9]/g, "") || "";
+    const duration = 1400;
+    const startTime = performance.now();
+
+    const step = (now) => {
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const currentValue = Math.round(targetValue * eased);
+      element.textContent = `${currentValue}${suffix}`;
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      }
+    };
+
+    requestAnimationFrame(step);
+  };
+
+  const counterObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting || entry.target.dataset.done === "true") return;
+        entry.target.dataset.done = "true";
+        animateCounter(entry.target);
+        counterObserver.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.6 }
+  );
+
+  counterItems.forEach((counter) => {
+    if (prefersReducedMotion) {
+      counter.textContent = `${counter.dataset.count}${counter.textContent.replace(/[0-9]/g, "")}`;
+    } else {
+      counterObserver.observe(counter);
+    }
+  });
+
+  if (!prefersReducedMotion) {
+    tiltCards.forEach((card) => {
+      card.addEventListener("mousemove", (event) => {
+        const rect = card.getBoundingClientRect();
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+        const rotateY = ((x / rect.width) - 0.5) * 10;
+        const rotateX = ((y / rect.height) - 0.5) * -10;
+
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+        card.style.boxShadow = "0 26px 60px rgba(52, 34, 17, 0.16)";
+      });
+
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "";
+        card.style.boxShadow = "";
+      });
+    });
+
+    interactiveSurfaces.forEach((surface) => {
+      surface.classList.add("interactive-surface");
+
+      surface.addEventListener("mousemove", (event) => {
+        const rect = surface.getBoundingClientRect();
+        const x = ((event.clientX - rect.left) / rect.width) * 100;
+        const y = ((event.clientY - rect.top) / rect.height) * 100;
+        surface.style.setProperty("--mx", `${x}%`);
+        surface.style.setProperty("--my", `${y}%`);
+      });
+
+      surface.addEventListener("mouseleave", () => {
+        surface.style.removeProperty("--mx");
+        surface.style.removeProperty("--my");
+      });
+    });
+  }
+
+  let activeStory = 0;
+  let sliderTimer = null;
+
+  const renderStory = (index) => {
+    storyCards.forEach((card, cardIndex) => {
+      card.classList.toggle("is-active", cardIndex === index);
+    });
+    dotButtons.forEach((button, buttonIndex) => {
+      button.classList.toggle("is-active", buttonIndex === index);
+    });
+    activeStory = index;
+  };
+
+  const queueNextStory = () => {
+    if (prefersReducedMotion || storyCards.length < 2) return;
+    clearInterval(sliderTimer);
+    sliderTimer = setInterval(() => {
+      const nextIndex = (activeStory + 1) % storyCards.length;
+      renderStory(nextIndex);
+    }, 4200);
+  };
+
+  dotButtons.forEach((button, index) => {
+    button.addEventListener("click", () => {
+      renderStory(index);
+      queueNextStory();
+    });
+  });
+
+  renderStory(0);
+  queueNextStory();
+
+  const openLightbox = (path, caption) => {
+    if (!lightbox || !lightboxImage || !lightboxCaption) return;
+    lightboxImage.src = path;
+    lightboxImage.alt = caption;
+    lightboxCaption.textContent = caption;
+    lightbox.classList.add("is-open");
+    lightbox.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  };
+
+  const closeLightbox = () => {
+    if (!lightbox || !lightboxImage || !lightboxCaption) return;
+    lightbox.classList.remove("is-open");
+    lightbox.setAttribute("aria-hidden", "true");
+    lightboxImage.src = "";
+    lightboxImage.alt = "";
+    lightboxCaption.textContent = "";
+    document.body.style.overflow = "";
+  };
+
+  if (galleryRails) {
+    galleryRails.addEventListener("click", (event) => {
+      const card = event.target.closest(".gallery-card");
+      if (!card) return;
+      openLightbox(card.dataset.image, card.dataset.caption || "Gallery image");
+    });
+  }
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener("click", closeLightbox);
+  }
+
+  if (lightbox) {
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) {
+        closeLightbox();
+      }
+    });
+  }
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && lightbox?.classList.contains("is-open")) {
+      closeLightbox();
+    }
+  });
+
+  if (form) {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const button = form.querySelector("button[type='submit']");
+      if (!button) return;
+
+      const originalText = button.textContent;
+      button.textContent = "Interest Sent";
+      button.disabled = true;
+
+      window.setTimeout(() => {
+        button.textContent = originalText;
+        button.disabled = false;
+        form.reset();
+      }, 2200);
+    });
+  }
 });

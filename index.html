@@ -2,596 +2,581 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Samidha</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samidha Bahuddeshiya Sanstha</title>
+  <meta
+    name="description"
+    content="Samidha Bahuddeshiya Sanstha creates socially sensible learning communities through early childhood education, community development, research, and service-learning."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Cormorant+Garamond:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="site-shell">
+    <header class="site-header" id="mainNav">
+      <div class="container nav-wrap">
+        <a href="#hero" class="brand">
+          <img src="logo.jpeg" alt="Samidha logo" class="brand-logo" />
+          <div class="brand-copy">
+            <span class="brand-name">Samidha</span>
+            <span class="brand-sub">Helping to Help</span>
+          </div>
+        </a>
 
-  <!-- =========== NAVBAR =========== -->
-  <nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
-    <div class="container">
-      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
-        <img src="logo.jpeg" alt="Samidha Logo" class="brand-logo"/>
-        <span class="brand-text">Samidha</span>
-      </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-        <span class="hamburger-icon"><span></span><span></span><span></span></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto gap-1">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
-          <li class="nav-item"><a class="nav-link" href="#continuum">Our Continuum</a></li>
-          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
-          <li class="nav-item"><a class="nav-link" href="#testimonials">Stories</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-          <li class="nav-item"><a class="nav-link nav-cta" href="#contact">Get Started</a></li>
-        </ul>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav">
+          <a href="#about">About</a>
+          <a href="#focus">Focus Areas</a>
+          <a href="#programs">Programs</a>
+          <a href="#founder">Founder</a>
+          <a href="#stories">Stories</a>
+          <a href="#contact" class="nav-cta">Get Involved</a>
+        </nav>
       </div>
-    </div>
-  </nav>
+    </header>
 
-  <!-- =========== HERO =========== -->
-  <section id="hero">
-    <div class="hero-bg-shapes">
-      <div class="shape shape-1"></div>
-      <div class="shape shape-2"></div>
-      <div class="shape shape-3"></div>
-      <div class="hero-dots"></div>
-    </div>
-    <div class="container hero-content">
-      <div class="row align-items-center min-vh-100 py-5">
-        <div class="col-lg-6 order-2 order-lg-1 fade-up">
-          <div class="hero-tag mb-3">
-            <span class="tag-amber">Samidha</span>
-            <span class="tag-sep">×</span>
-            <span class="tag-green">Samidha</span>
-          </div>
-          <h1 class="hero-title">Every Child Deserves a <span class="highlight-amber">Strong Start</span> in Life</h1>
-          <p class="hero-sub">We transform <strong>homes into learning spaces</strong> and build <strong>communities of growth</strong> — from 0 to 18 years, bridging early childhood education with social development.</p>
-          <div class="hero-btns d-flex flex-wrap gap-3 mt-4">
-            <a href="#programs" class="btn btn-hero-primary">Explore Programs <i class="fas fa-arrow-right ms-2"></i></a>
-            <a href="#about" class="btn btn-hero-outline">Our Story</a>
-          </div>
-          <div class="hero-stats d-flex gap-4 mt-5">
-            <div class="stat-item">
-              <span class="stat-num">1000<span class="stat-plus">+</span></span>
-              <span class="stat-label">Children's Videos</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-num">14<span class="stat-plus">+</span></span>
-              <span class="stat-label">Years Experience</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-num">3</span>
-              <span class="stat-label">States Reached</span>
-            </div>
-          </div>
+    <main>
+      <section class="hero-section" id="hero">
+        <div class="hero-orbs">
+          <span class="orb orb-amber"></span>
+          <span class="orb orb-leaf"></span>
+          <span class="orb orb-sand"></span>
         </div>
-        <div class="col-lg-6 order-1 order-lg-2 text-center fade-up delay-200">
-          <div class="hero-img-wrap">
-            <div class="hero-card card-amber">
-              <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.12%20AM.jpeg" alt="Happy children learning" class="hero-main-img"/>
-              <div class="float-badge badge-green">
-                <i class="fas fa-seedling me-1"></i> Helping to Help
-              </div>
-              <div class="float-badge badge-amber right-badge">
-                <i class="fas fa-home me-1"></i> Home as Learning Space
-              </div>
-            </div>
-            <div class="hero-img-secondary">
-              <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.13%20AM.jpeg" alt="Community learning"/>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="hero-wave">
-      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fffdf7"/>
-      </svg>
-    </div>
-  </section>
 
-  <!-- =========== ABOUT =========== -->
-  <section id="about" class="section-pad bg-warm">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6 fade-up">
-          <div class="about-img-grid">
-            <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM.jpeg" alt="Children in class" class="about-img-main"/>
-            <div class="about-img-stack">
-              <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%281%29.jpeg" alt="Samidha" class="about-img-sm"/>
-              <div class="about-pill">
-                <span class="pill-amber">Samidha</span>
-                <span>Early Childhood Education</span>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">Registered Trust since 2009 • 15+ years of work • Rural, urban, and tribal communities</div>
+            <h1>
+              Building a
+              <span>socially sensible world</span>
+              through education
+            </h1>
+            <p class="hero-text">
+              Samidha Bahuddeshiya Sanstha works across early childhood,
+              schools, universities, and communities to create happier,
+              healthier, and more self-reliant learning ecosystems. Our work
+              connects home as a learning space with long-term community development.
+            </p>
+            <div class="hero-actions">
+              <a href="#programs" class="button button-primary">Explore Our Work</a>
+              <a href="#founder" class="button button-secondary">Meet Our Founder</a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-card">
+                <strong data-count="15">15+</strong>
+                <span>Years of field experience and research</span>
               </div>
-              <div class="about-pill pill-alt">
-                <span class="pill-green">Samidha</span>
-                <span>Community Development</span>
+              <div class="stat-card">
+                <strong data-count="3">3</strong>
+                <span>Age continuum stages from early years to secondary education</span>
+              </div>
+              <div class="stat-card">
+                <strong data-count="2">2</strong>
+                <span>Connected pathways: home learning and learning communities</span>
               </div>
             </div>
           </div>
-        </div>
-        <div class="col-lg-6 fade-up delay-200">
-          <div class="section-label label-amber">WHO WE ARE</div>
-          <h2 class="section-title">Two Organisations, <span class="highlight-green">One Continuum</span></h2>
-          <p class="section-body">
-            <strong>Samidha</strong> (Social, Physical, Aesthetic, Cognitive, Emotional + Early Childhood Education) believes the environment is the best asset for nurturing innate capabilities. We empower parents, teachers, and communities with the knowledge to transform everyday spaces into rich learning environments.
-          </p>
-          <p class="section-body">
-            <strong>Samidha</strong> (Sustainable, Agriculture, Inspired, Democratic, Happy Association) works with rural, urban, and tribal communities to build a socially sensible world through education, research, and sustainable community development.
-          </p>
-          <div class="founders-row row g-3 mt-4">
-            <div class="col-6">
-              <div class="founder-card">
-                <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%282%29.jpeg" alt="Aparna Chaudhari" class="founder-img"/>
-                <div>
-                  <strong>Aparna Chaudhari</strong>
-                  <p>M.Ed · MSW (Psychiatry) · 14+ yrs</p>
+
+          <div class="hero-visual reveal reveal-delay-1">
+            <div class="hero-collage">
+              <article class="hero-main-card tilt-card">
+                <img
+                  src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (8).jpeg"
+                  alt="Samidha community learning work"
+                  class="hero-main-image"
+                />
+                <div class="floating-chip chip-top">
+                  <i class="fa-solid fa-house-chimney"></i>
+                  Home as a learning space
+                </div>
+                <div class="floating-chip chip-bottom">
+                  <i class="fa-solid fa-people-group"></i>
+                  Learning communities for change
+                </div>
+              </article>
+
+              <div class="hero-side-stack">
+                <div class="mini-card mini-card-photo tilt-card">
+                  <img
+                    src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (6).jpeg"
+                    alt="Children and educators learning together"
+                  />
+                </div>
+
+                <div class="mini-card mini-card-panel">
+                  <span class="panel-kicker">Core promise</span>
+                  <h3>Happy early years, active communities, and sustainable development.</h3>
+                  <p>
+                    The combined references point to one continuous journey:
+                    nurture children well, strengthen families, and build more
+                    socially sensible communities.
+                  </p>
                 </div>
               </div>
             </div>
-            <div class="col-6">
-              <div class="founder-card">
-                <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%283%29.jpeg" alt="Sachin Mohite" class="founder-img"/>
-                <div>
+          </div>
+        </div>
+
+        <div class="marquee-band">
+          <div class="marquee-track">
+            <span>Helping to Help</span>
+            <span>Early Childhood Education</span>
+            <span>Home as a Learning Space</span>
+            <span>Learning Communities</span>
+            <span>Research and Evaluation</span>
+            <span>Service-Learning</span>
+            <span>Rural • Urban • Tribal</span>
+            <span>Helping to Help</span>
+            <span>Early Childhood Education</span>
+            <span>Home as a Learning Space</span>
+            <span>Learning Communities</span>
+            <span>Research and Evaluation</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-light" id="about">
+        <div class="container split-section">
+          <div class="section-media reveal">
+            <div class="stacked-media">
+              <img
+                src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM.jpeg"
+                alt="Children participating in Samidha programs"
+                class="media-large"
+              />
+              <img
+                src="img/WhatsApp Image 2026-04-13 at 11.02.13 AM (6).jpeg"
+                alt="Samidha founders and participants"
+                class="media-small"
+              />
+              <div class="media-note">
+                <span>Who We Are</span>
+                Sustainable • Agriculture • Inspired • Democratic • Happy • Association
+              </div>
+            </div>
+          </div>
+
+          <div class="section-copy reveal reveal-delay-1">
+            <div class="section-tag">About Samidha</div>
+            <h2>A mission-driven trust creating socially sensible communities.</h2>
+            <p>
+              Samidha Bahuddeshiya Sanstha is on a mission to create a socially
+              sensible world. Across our references, that mission consistently
+              appears as education-led community development rooted in dignity,
+              participation, self-reliance, and care.
+            </p>
+            <p>
+              We work in villages, urban neighborhoods, and tribal contexts. We
+              also connect schools, universities, NGOs, and families so that
+              education is not isolated from life but woven into it.
+            </p>
+
+            <div class="accent-grid">
+              <article class="accent-card">
+                <i class="fa-solid fa-bullseye"></i>
+                <h3>Mission</h3>
+                <p>To create a socially sensible world through education and community action.</p>
+              </article>
+              <article class="accent-card accent-card-alt">
+                <i class="fa-solid fa-eye"></i>
+                <h3>Vision</h3>
+                <p>Sustainable community development and happy, healthy learning journeys for all.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cream" id="focus">
+        <div class="container">
+          <div class="section-heading center reveal">
+            <div class="section-tag">Our Focus Areas</div>
+            <h2>Two connected pathways across one learning continuum.</h2>
+            <p>
+              The PDF makes this very clear: one pathway strengthens early years
+              and home-based learning environments, while the other builds active
+              learning communities and community development systems.
+            </p>
+          </div>
+
+          <div class="community-grid">
+            <article class="community-card reveal">
+              <div class="section-thumb">
+                <img src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (11).jpeg" alt="Early learning moment" />
+              </div>
+              <div class="community-icon"><i class="fa-solid fa-baby"></i></div>
+              <h3>SpacECE</h3>
+              <p>
+                Home as a learning space for children 0 to 8 years, with focus
+                on early childhood education, parenting, teacher development,
+                quality resources, and cost-effective learning solutions.
+              </p>
+            </article>
+
+            <article class="community-card reveal reveal-delay-1">
+              <div class="section-thumb">
+                <img src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (18).jpeg" alt="Community learning activity" />
+              </div>
+              <div class="community-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+              <h3>Samidha Learning Communities</h3>
+              <p>
+                Work with rural, urban, and tribal communities through learning
+                centers, social sensibility, service-learning, research, and
+                long-term community development.
+              </p>
+            </article>
+
+            <article class="community-card reveal reveal-delay-2">
+              <div class="section-thumb">
+                <img src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (21).jpeg" alt="Children progressing through learning stages" />
+              </div>
+              <div class="community-icon"><i class="fa-solid fa-arrows-left-right-to-line"></i></div>
+              <h3>0 to 18 Continuum</h3>
+              <p>
+                Early years, elementary education, and secondary education are
+                treated as one connected journey rather than separate fragments.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="programs">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-tag">Programs & Services</div>
+            <h2>What Samidha and SpacECE offer across homes, schools, and communities.</h2>
+            <p>
+              These sections are drawn directly from the PDF, the website notes,
+              and the concept note, then organized into a cleaner, more visual layout.
+            </p>
+          </div>
+
+          <div class="initiative-grid">
+            <article class="initiative-card reveal">
+              <div class="section-thumb section-thumb-dark">
+                <img src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (3).jpeg" alt="Talk series and training session" />
+              </div>
+              <span class="initiative-no">01</span>
+              <h3>Talk Series & Training</h3>
+              <p>
+                Knowledge-awareness-implementation sessions, teacher and parent
+                training, and para-professional development for stronger learning environments.
+              </p>
+            </article>
+            <article class="initiative-card reveal reveal-delay-1">
+              <div class="section-thumb section-thumb-dark">
+                <img src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (5).jpeg" alt="Learning center activity" />
+              </div>
+              <span class="initiative-no">02</span>
+              <h3>Learning Centers & Community Work</h3>
+              <p>
+                Programs in urban slums, rural locations, and tribal settings,
+                including remedial education, community awareness, and social sensibility camps.
+              </p>
+            </article>
+            <article class="initiative-card reveal reveal-delay-2">
+              <div class="section-thumb section-thumb-dark">
+                <img src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (16).jpeg" alt="Research and education field documentation" />
+              </div>
+              <span class="initiative-no">03</span>
+              <h3>Research, Evaluation & Portals</h3>
+              <p>
+                Educational research, impact analysis, service-learning portals,
+                consultations, and technology-enabled solutions for scale and support.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-light" id="continuum">
+        <div class="container process-layout">
+          <div class="section-copy reveal">
+            <div class="section-tag">Learning Continuum</div>
+            <h2>From newborn care to secondary schooling, one coherent pathway.</h2>
+            <p>
+              The PDF frames SpacECE and Samidha as one continuum: early years
+              for ages 0 to 8, elementary learning for ages 8 to 14, and
+              secondary learning for ages 14 to 18.
+            </p>
+            <a href="#stories" class="text-link">See success stories <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="process-panel reveal reveal-delay-1">
+            <div class="panel-photo-band">
+              <img src="img/WhatsApp Image 2026-04-13 at 11.02.13 AM (2).jpeg" alt="Young children learning" />
+              <img src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (12).jpeg" alt="School-age learning activity" />
+              <img src="img/WhatsApp Image 2026-04-13 at 11.02.14 AM (24).jpeg" alt="Older students and community engagement" />
+            </div>
+            <div class="process-step">
+              <span>01</span>
+              <div>
+                <h3>0 to 8 Years</h3>
+                <p>Newborn, toddlerhood, preschool, and pre-primary care through home-based and early learning support.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span>02</span>
+              <div>
+                <h3>8 to 14 Years</h3>
+                <p>Primary and middle school support through learning communities and stronger educational participation.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span>03</span>
+              <div>
+                <h3>14 to 18 Years</h3>
+                <p>Secondary education, citizenship, social responsibility, leadership, and community engagement.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span>04</span>
+              <div>
+                <h3>Community Outcome</h3>
+                <p>Self-reliance, democratic values, sustainable consumption, social security, and internal happiness.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cream" id="founder">
+        <div class="container split-section founder-spotlight">
+          <div class="section-media reveal">
+            <div class="founder-visual-shell tilt-card interactive-surface">
+              <div class="founder-main-frame">
+                <img
+                  src="img/sachin-profile-2.jpg"
+                  alt="Sachin Mohite portrait"
+                  class="founder-main-image"
+                />
+              </div>
+              <div class="founder-corner-card">
+                <img
+                  src="img/sachin-profile-1.jpg"
+                  alt="Sachin Mohite second portrait"
+                  class="founder-corner-image"
+                />
+                <div class="founder-corner-copy">
+                  <span>Founder</span>
                   <strong>Sachin Mohite</strong>
-                  <p>PhD Education (York) · MCA · 15+ yrs</p>
                 </div>
               </div>
+              <div class="founder-badge founder-badge-top">Research • Education • Systems</div>
+              <div class="founder-badge founder-badge-bottom">15+ years of experience</div>
+            </div>
+          </div>
+
+          <div class="section-copy reveal reveal-delay-1">
+            <div class="section-tag">Founder Spotlight</div>
+            <h2>Sachin sir's work brings research, education, and community systems together.</h2>
+            <p>
+              Sachin Mohite is one of the founders highlighted in the PDF and the
+              academic expert reviewer named in your concept note. His work spans
+              education, research, service-learning, active citizenship, program
+              design, and long-term systemic thinking.
+            </p>
+            <p>
+              This profile deserves its own dedicated page, so we now spotlight
+              him here and then let visitors continue to a separate profile page
+              for his credentials, research direction, and experience.
+            </p>
+
+            <div class="info-list">
+              <div class="info-item"><strong>Experience</strong><span>15+ years across education and social impact</span></div>
+              <div class="info-item"><strong>Qualification</strong><span>PhD in Education, MA Education, MCA, BSc and more</span></div>
+              <div class="info-item"><strong>Role</strong><span>Founder, researcher, advisor, and systems thinker</span></div>
+            </div>
+
+            <div class="hero-actions founder-actions">
+              <a href="sachin.html" class="button button-primary">Visit Profile</a>
+              <a href="https://www.sachinmohite.com" target="_blank" rel="noreferrer" class="button button-secondary">Original Website</a>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- =========== MISSION / VISION =========== -->
-  <section class="section-pad bg-split">
-    <div class="container">
-      <div class="row g-4">
-        <div class="col-md-6 fade-up">
-          <div class="mv-card mv-amber">
-            <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
-            <h3>Our Mission</h3>
-            <p>Creating awareness about early childhood education and building an ecosystem where every child, family, and community can thrive — socially, cognitively, and emotionally.</p>
+      <section class="section section-gallery" id="stories">
+        <div class="gallery-container">
+          <div class="section-heading center reveal">
+            <div class="section-tag">Photo Gallery</div>
+            <h2>Every field image flowing through one living gallery.</h2>
+            <p>
+              This gallery uses every image currently placed inside the
+              <code>img</code> folder and presents them as continuous moving rails.
+              Hover to pause and click any frame for a closer view.
+            </p>
           </div>
-        </div>
-        <div class="col-md-6 fade-up delay-200">
-          <div class="mv-card mv-green">
-            <div class="mv-icon"><i class="fas fa-eye"></i></div>
-            <h3>Our Vision</h3>
-            <p>Assuring happy, healthy, engaging, and fun-filled early years to every child in the world — and sustainable community development through education for all ages.</p>
-          </div>
-        </div>
-      </div>
-      <div class="values-row row g-3 mt-5">
-        <div class="col-12 text-center mb-2">
-          <div class="section-label label-green">OUR VALUES</div>
-          <h2 class="section-title">What Drives Us</h2>
-        </div>
-        <div class="col-6 col-md-3 fade-up"><div class="value-chip chip-amber"><i class="fas fa-heart"></i><span>Compassion</span></div></div>
-        <div class="col-6 col-md-3 fade-up delay-100"><div class="value-chip chip-green"><i class="fas fa-handshake"></i><span>Collaboration</span></div></div>
-        <div class="col-6 col-md-3 fade-up delay-200"><div class="value-chip chip-amber"><i class="fas fa-star"></i><span>Quality</span></div></div>
-        <div class="col-6 col-md-3 fade-up delay-300"><div class="value-chip chip-green"><i class="fas fa-link"></i><span>Consistency</span></div></div>
-      </div>
-    </div>
-  </section>
 
-  <!-- =========== PROGRAMS =========== -->
-  <section id="programs" class="section-pad bg-warm">
-    <div class="container">
-      <div class="text-center mb-5 fade-up">
-        <div class="section-label label-amber">WHAT WE OFFER</div>
-        <h2 class="section-title">Programs & Services</h2>
-        <p class="section-sub">Comprehensive offerings for children, parents, educators, and communities</p>
-      </div>
-      <div class="row g-4">
-        <!-- Samidha Programs -->
-        <div class="col-12 fade-up">
-          <div class="prog-brand-label bg-amber-soft"><span class="tag-amber fw-bold">Samidha</span> — Home As A Learning Space</div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up">
-          <div class="prog-card">
-            <div class="prog-icon icon-amber"><i class="fas fa-microphone"></i></div>
-            <h4>Talk Series</h4>
-            <p>Knowledge–Awareness–Implementation sessions for parents, educators, and professionals on Early Childhood Education.</p>
-            <span class="prog-tag tag-amber">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-100">
-          <div class="prog-card">
-            <div class="prog-icon icon-amber"><i class="fas fa-chalkboard-teacher"></i></div>
-            <h4>Training</h4>
-            <p>Structured training for parents and para-professionals to enable home-based learning environments for young children.</p>
-            <span class="prog-tag tag-amber">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-200">
-          <div class="prog-card">
-            <div class="prog-icon icon-amber"><i class="fas fa-certificate"></i></div>
-            <h4>Certification</h4>
-            <p>Entry-level professional certification programs in Early Childhood Education and child development practices.</p>
-            <span class="prog-tag tag-amber">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-300">
-          <div class="prog-card">
-            <div class="prog-icon icon-amber"><i class="fas fa-puzzle-piece"></i></div>
-            <h4>Products</h4>
-            <p>Educational kits, virtual classes, SpacACTIVE daily activity plans, and SpaceTube video subscriptions for children 0–8.</p>
-            <span class="prog-tag tag-amber">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-100">
-          <div class="prog-card">
-            <div class="prog-icon icon-amber"><i class="fas fa-headset"></i></div>
-            <h4>Consultation</h4>
-            <p>Expert interactions, child management guidance, and professional consultation services through the Samidha portal.</p>
-            <span class="prog-tag tag-amber">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-200">
-          <div class="prog-card">
-            <div class="prog-icon icon-amber"><i class="fas fa-home"></i></div>
-            <h4>SPACE-CENTER</h4>
-            <p>Moms' space, Hobby homes, and Virtual community — creating a village of support around every child's growth.</p>
-            <span class="prog-tag tag-amber">Samidha</span>
-          </div>
-        </div>
-
-        <!-- Samidha Programs -->
-        <div class="col-12 fade-up mt-3">
-          <div class="prog-brand-label bg-green-soft"><span class="tag-green fw-bold">Samidha</span> — Learning Communities</div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up">
-          <div class="prog-card prog-card-green">
-            <div class="prog-icon icon-green"><i class="fas fa-drafting-compass"></i></div>
-            <h4>Program Design</h4>
-            <p>Supporting NGOs and community organisations in designing and implementing effective educational programs.</p>
-            <span class="prog-tag tag-green">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-100">
-          <div class="prog-card prog-card-green">
-            <div class="prog-icon icon-green"><i class="fas fa-school"></i></div>
-            <h4>Learning Centers</h4>
-            <p>Running learning centers in urban slums, rural, and tribal areas — bringing quality education to the most underserved.</p>
-            <span class="prog-tag tag-green">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-200">
-          <div class="prog-card prog-card-green">
-            <div class="prog-icon icon-green"><i class="fas fa-flask"></i></div>
-            <h4>Research</h4>
-            <p>Educational research, impact analysis, and evaluation studies to inform policy and program improvement.</p>
-            <span class="prog-tag tag-green">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-300">
-          <div class="prog-card prog-card-green">
-            <div class="prog-icon icon-green"><i class="fas fa-laptop-code"></i></div>
-            <h4>ACE-SL Portal</h4>
-            <p>Service-Learning web portal for schools and universities enabling community engagement and academic-community connection.</p>
-            <span class="prog-tag tag-green">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-100">
-          <div class="prog-card prog-card-green">
-            <div class="prog-icon icon-green"><i class="fas fa-hands-helping"></i></div>
-            <h4>Active Citizens</h4>
-            <p>Path of happiness — fostering social sensibility, self-reliance, and democratic values in individuals and communities.</p>
-            <span class="prog-tag tag-green">Samidha</span>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-4 fade-up delay-200">
-          <div class="prog-card prog-card-green">
-            <div class="prog-icon icon-green"><i class="fas fa-project-diagram"></i></div>
-            <h4>SamAgra Solutions</h4>
-            <p>Tech-integrated products and non-profit consultation services for sustainable community development.</p>
-            <span class="prog-tag tag-green">Samidha</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========== CONTINUUM =========== -->
-  <section id="continuum" class="section-pad bg-dark-warm">
-    <div class="container">
-      <div class="text-center mb-5 fade-up">
-        <div class="section-label label-green">THE FULL JOURNEY</div>
-        <h2 class="section-title text-white">0 to 18 — An Unbroken <span class="highlight-amber">Continuum</span></h2>
-        <p class="section-sub text-white-50">Samidha supports the full childhood education journey</p>
-      </div>
-      <div class="continuum-track fade-up">
-        <div class="ctrack-line"></div>
-        <div class="row g-0">
-          <div class="col">
-            <div class="ctrack-phase phase-amber">
-              <div class="phase-dot dot-amber-filled"></div>
-              <div class="phase-label">0–8 Yrs</div>
-              <div class="phase-name">Samidha</div>
-              <div class="phase-stages">
-                <span>New Born</span>
-                <span>Toddler</span>
-                <span>Preschool</span>
-                <span>Pre-Primary</span>
+          <div class="gallery-shell reveal">
+            <div class="gallery-overview">
+              <div class="gallery-pill">
+                <span class="gallery-count" id="galleryCount">0</span>
+                <span>images in motion</span>
               </div>
             </div>
-          </div>
-          <div class="col">
-            <div class="ctrack-phase phase-green">
-              <div class="phase-dot dot-green-filled"></div>
-              <div class="phase-label">8–14 Yrs</div>
-              <div class="phase-name">Samidha</div>
-              <div class="phase-stages">
-                <span>Primary</span>
-                <span>Middle School</span>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="ctrack-phase phase-green-dark">
-              <div class="phase-dot dot-green-dark-filled"></div>
-              <div class="phase-label">14–18 Yrs</div>
-              <div class="phase-name">Samidha</div>
-              <div class="phase-stages">
-                <span>Secondary</span>
-                <span>Community</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="biz-model row g-4 mt-5">
-        <div class="col-md-6 fade-up">
-          <div class="biz-card biz-b2b">
-            <h4 class="biz-title">B2B Partners</h4>
-            <div class="biz-chips">
-              <span>NGOs & NPOs</span>
-              <span>Schools & Universities</span>
-              <span>Anganwadi</span>
-              <span>Government Tie-ups</span>
-              <span>CSR Partners</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 fade-up delay-200">
-          <div class="biz-card biz-b2c">
-            <h4 class="biz-title">B2C Clients</h4>
-            <div class="biz-chips">
-              <span>Parents</span>
-              <span>Teachers</span>
-              <span>Caregivers</span>
-              <span>Educators</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- =========== GALLERY =========== -->
-  <section id="gallery" class="section-pad bg-warm">
-    <div class="container">
-      <div class="text-center mb-5 fade-up">
-        <div class="section-label label-amber">SUCCESS STORIES</div>
-        <h2 class="section-title">Impact in Action</h2>
-        <p class="section-sub">From state-level consultations to tribal learning centers — our work spans communities</p>
-      </div>
-      <div class="gallery-grid fade-up">
-        <div class="g-item g-lg" style="--bg: url('img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%284%29.jpeg')">
-          <div class="g-overlay"><span>State-Level ECE Consultation</span></div>
+            <div class="gallery-rails" id="galleryRails" aria-live="polite"></div>
+          </div>
         </div>
-        <div class="g-item" style="--bg: url('img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%285%29.jpeg')">
-          <div class="g-overlay"><span>SPACE Talks Series</span></div>
-        </div>
-        <div class="g-item" style="--bg: url('img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%286%29.jpeg')">
-          <div class="g-overlay"><span>1000+ Children's Videos</span></div>
-        </div>
-        <div class="g-item" style="--bg: url('img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%287%29.jpeg')">
-          <div class="g-overlay"><span>Social Sensibility Camps</span></div>
-        </div>
-        <div class="g-item g-lg" style="--bg: url('img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%288%29.jpeg')">
-          <div class="g-overlay"><span>Rural Educational Programs</span></div>
-        </div>
-        <div class="g-item" style="--bg: url('img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%289%29.jpeg')">
-          <div class="g-overlay"><span>Urban Slum Development</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- =========== TESTIMONIALS =========== -->
-  <section id="testimonials" class="section-pad bg-amber-hero">
-    <div class="container">
-      <div class="text-center mb-5 fade-up">
-        <div class="section-label label-dark">COMMUNITY VOICES</div>
-        <h2 class="section-title">What People Say</h2>
-      </div>
-      <div id="testimonialCarousel" class="carousel slide fade-up" data-bs-ride="carousel">
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <div class="testi-card">
-              <div class="testi-stars">★★★★★</div>
-              <p class="testi-text">"Samidha helped me understand that my home is already a wonderful learning environment. The training gave me practical tools to support my toddler's development without expensive toys or materials."</p>
-              <div class="testi-author">
-                <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%2810%29.jpeg" alt="Parent"/>
-                <div><strong>Priya Sharma</strong><span>Parent, Pune</span></div>
-              </div>
-            </div>
+      <section class="section section-testimonial">
+        <div class="container testimonial-layout">
+          <div class="testimonial-copy reveal">
+            <div class="section-tag">Impact Snapshot</div>
+            <h2>Education, research, and community change working together.</h2>
+            <p>
+              Across the PDF, the Word docs, and the profile references, one
+              thing stays consistent: Samidha is not just delivering programs,
+              it is trying to build a thoughtful and sustainable ecosystem.
+            </p>
           </div>
-          <div class="carousel-item">
-            <div class="testi-card">
-              <div class="testi-stars">★★★★★</div>
-              <p class="testi-text">"Samidha's learning center in our village changed everything. Children who never had access to quality education now read, write, and dream bigger. The teachers are compassionate and dedicated."</p>
-              <div class="testi-author">
-                <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%2811%29.jpeg" alt="Community member"/>
-                <div><strong>Rajan Patil</strong><span>Community Leader, Rural Maharashtra</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="carousel-item">
-            <div class="testi-card">
-              <div class="testi-stars">★★★★★</div>
-              <p class="testi-text">"The Samidha certification program transformed my career. I now run a successful early childhood program and feel truly equipped with evidence-based knowledge. Sachin and Aparna are exceptional educators."</p>
-              <div class="testi-author">
-                <img src="img/WhatsApp%20Image%202026-04-13%20at%2011.02.14%20AM%20%2812%29.jpeg" alt="Teacher"/>
-                <div><strong>Meghna Desai</strong><span>Certified Early Childhood Educator</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="carousel-controls">
-          <button class="carousel-btn" data-bs-target="#testimonialCarousel" data-bs-slide="prev"><i class="fas fa-chevron-left"></i></button>
-          <button class="carousel-btn" data-bs-target="#testimonialCarousel" data-bs-slide="next"><i class="fas fa-chevron-right"></i></button>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- =========== CONTACT =========== -->
-  <section id="contact" class="section-pad bg-warm">
-    <div class="container">
-      <div class="row g-5 align-items-start">
-        <div class="col-lg-5 fade-up">
-          <div class="section-label label-green">REACH OUT</div>
-          <h2 class="section-title">Let's Grow <span class="highlight-amber">Together</span></h2>
-          <p class="section-body">Whether you're a parent, educator, NGO, or CSR partner — we'd love to connect and explore how we can work together for children and communities.</p>
-          <div class="contact-info mt-4">
-            <div class="ci-item">
-              <div class="ci-icon icon-amber"><i class="fas fa-phone"></i></div>
+          <div class="story-slider reveal reveal-delay-1">
+            <article class="story-card is-active">
+              <span class="story-label">Early Years</span>
+              <p>
+                SpacECE focuses on awareness, teacher and parent development,
+                quality resources, and making home a powerful learning environment.
+              </p>
+            </article>
+            <article class="story-card">
+              <span class="story-label">Communities</span>
+              <p>
+                Samidha supports urban slums, remote rural areas, and tribal
+                communities through learning centers, awareness, and development work.
+              </p>
+            </article>
+            <article class="story-card">
+              <span class="story-label">Systems</span>
+              <p>
+                Research, evaluation, portals, services, and partnerships help
+                the work move beyond isolated projects toward long-term change.
+              </p>
+            </article>
+
+            <div class="slider-dots" aria-label="Story slider controls">
+              <button class="dot-button is-active" type="button" aria-label="Show story 1"></button>
+              <button class="dot-button" type="button" aria-label="Show story 2"></button>
+              <button class="dot-button" type="button" aria-label="Show story 3"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cta" id="contact">
+        <div class="container cta-shell reveal">
+          <div class="cta-copy">
+            <div class="section-tag">Contact & Legal</div>
+            <h2>Connect with Samidha and continue the journey.</h2>
+            <p>
+              The PDF also clarifies the broader structure: Samidha Bahuddeshiya
+              Sanstha is a trust established in 2009, and the work spans
+              nonprofit and learning-focused initiatives across multiple formats.
+            </p>
+
+            <div class="contact-list">
               <div>
-                <strong>Samidha</strong>
-                <p>+91 90963 05648</p>
+                <span>Phone</span>
+                <a href="tel:+919096305648">+91 90963 05648</a>
               </div>
-            </div>
-            <div class="ci-item">
-              <div class="ci-icon icon-green"><i class="fas fa-phone"></i></div>
               <div>
-                <strong>Samidha</strong>
-                <p>+44 78239 06313</p>
+                <span>Founder Contact</span>
+                <a href="tel:+919372744039">+91 93727 44039</a>
               </div>
-            </div>
-            <div class="ci-item">
-              <div class="ci-icon icon-amber"><i class="fas fa-envelope"></i></div>
               <div>
-                <strong>Email</strong>
-                <p>aparna.chaudhari@spacece.co<br/>me@sachinmohite.com</p>
+                <span>Email</span>
+                <a href="mailto:helping2help@gmail.com">helping2help@gmail.com</a>
+              </div>
+              <div>
+                <span>Profile</span>
+                <a href="sachin.html">Visit Sachin sir's page</a>
               </div>
             </div>
           </div>
-          <div class="contact-socials mt-4">
-            <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-youtube"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-linkedin-in"></i></a>
-          </div>
-        </div>
-        <div class="col-lg-7 fade-up delay-200">
-          <div class="contact-form-card">
-            <div class="form-row-top">
-              <span class="form-label-tag">Send a Message</span>
-            </div>
-            <form id="contactForm">
-              <div class="row g-3">
-                <div class="col-sm-6">
-                  <label class="form-label">Your Name</label>
-                  <input type="text" class="form-control custom-input" placeholder="E.g. Priya Sharma"/>
-                </div>
-                <div class="col-sm-6">
-                  <label class="form-label">Email Address</label>
-                  <input type="email" class="form-control custom-input" placeholder="you@example.com"/>
-                </div>
-                <div class="col-12">
-                  <label class="form-label">I am a...</label>
-                  <select class="form-select custom-input">
-                    <option>Parent / Caregiver</option>
-                    <option>Teacher / Educator</option>
-                    <option>NGO / Non-profit</option>
-                    <option>School / University</option>
-                    <option>CSR Partner</option>
-                    <option>Other</option>
-                  </select>
-                </div>
-                <div class="col-12">
-                  <label class="form-label">Message</label>
-                  <textarea class="form-control custom-input" rows="4" placeholder="How can we help you or your community?"></textarea>
-                </div>
-                <div class="col-12">
-                  <button type="submit" class="btn btn-submit">Send Message <i class="fas fa-paper-plane ms-2"></i></button>
-                </div>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- =========== FOOTER =========== -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="row g-4 footer-top">
-        <div class="col-lg-4">
+          <form class="cta-form" id="contactForm">
+            <label>
+              <span>Your name</span>
+              <input type="text" name="name" placeholder="Enter your name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="Enter your email" />
+            </label>
+            <label>
+              <span>I want to connect as</span>
+              <select name="interest">
+                <option>Parent or caregiver</option>
+                <option>Teacher or educator</option>
+                <option>School or university</option>
+                <option>NGO or CSR partner</option>
+                <option>Research or advisory collaborator</option>
+              </select>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Tell us how you would like to connect with Samidha"></textarea>
+            </label>
+            <button type="submit" class="button button-primary button-full">Send Interest</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="gallery-lightbox" id="galleryLightbox" aria-hidden="true">
+      <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close gallery preview">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImage" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
           <div class="footer-brand">
-            <img src="logo.jpeg" alt="Samidha Logo" class="footer-logo"/>
-            <span class="brand-text light">Samidha</span>
+            <img src="logo.jpeg" alt="Samidha logo" class="footer-logo" />
+            <div>
+              <strong>Samidha Bahuddeshiya Sanstha</strong>
+              <span>Helping to Help</span>
+            </div>
           </div>
-          <p class="footer-desc">Nurturing early learners and building sustainable communities — from 0 to 18 and beyond.</p>
-          <div class="footer-legal mt-3">
-            <span>Samidha India Foundation — Sec. 8 (2020)</span><br/>
-            <span>Samidha Bahuddeshiya Sanstha — Trust (2009)</span>
-          </div>
+          <p>
+            Trust established in 2009. Building learning communities, early
+            childhood support systems, research initiatives, and education-led social change.
+          </p>
         </div>
-        <div class="col-6 col-lg-2">
-          <h6 class="footer-heading">Samidha</h6>
-          <ul class="footer-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#programs">Programs</a></li>
-            <li><a href="https://www.spacece.co" target="_blank">Portal</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-        <div class="col-6 col-lg-2">
-          <h6 class="footer-heading">Samidha</h6>
-          <ul class="footer-links">
-            <li><a href="#programs">Learning Centers</a></li>
-            <li><a href="#programs">Research</a></li>
-            <li><a href="https://www.samidha.org" target="_blank">Website</a></li>
-            <li><a href="#contact">Partner</a></li>
-          </ul>
-        </div>
-        <div class="col-lg-4">
-          <h6 class="footer-heading">Stay Connected</h6>
-          <p class="footer-desc">Join our newsletter for resources, events, and updates.</p>
-          <div class="footer-newsletter">
-            <input type="email" placeholder="Enter your email"/>
-            <button><i class="fas fa-arrow-right"></i></button>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 Samidha. Built with ❤️ for every child.</span>
-        <div class="footer-socials">
-          <a href="#"><i class="fab fa-facebook-f"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
-          <a href="#"><i class="fab fa-linkedin-in"></i></a>
-        </div>
-      </div>
-    </div>
-  </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#programs">Programs</a>
+          <a href="#founder">Founder</a>
+          <a href="sachin.html">Profile</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
