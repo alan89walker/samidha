@@ -1,42 +1,51 @@
 document.addEventListener("DOMContentLoaded", () => {
   const galleryImages = [
-    "img/WhatsApp Image 2026-04-13 at 11.02.12 AM (1).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.12 AM (2).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.12 AM.jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (1).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (2).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (3).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (4).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (5).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (6).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM (7).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.13 AM.jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (1).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (10).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (11).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (12).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (13).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (14).jpeg",
     "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (15).jpeg",
     "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (16).jpeg",
     "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (17).jpeg",
     "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (18).jpeg",
     "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (19).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (2).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (20).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (21).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (22).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (23).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (24).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (25).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (3).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (4).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (5).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (6).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (7).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (8).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM (9).jpeg",
-    "img/WhatsApp Image 2026-04-13 at 11.02.14 AM.jpeg"
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM.jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (1).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (2).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (3).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (4).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (5).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (6).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (7).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (8).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (9).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (10).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (11).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (12).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.29 PM (13).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.30 PM.jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.30 PM (1).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.30 PM (2).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.30 PM (3).jpeg",
+    "img/WhatsApp Image 2026-04-21 at 4.11.30 PM (4).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM.jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (1).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (2).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (3).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (4).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (5).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (6).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (7).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (8).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (9).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.00.57 PM (10).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.04.45 PM.jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.04.45 PM (1).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.04.45 PM (2).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.04.45 PM (3).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.04.45 PM (4).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 2.04.46 PM.jpeg",
+    "img/WhatsApp Image 2026-04-24 at 3.01.33 PM.jpeg",
+    "img/WhatsApp Image 2026-04-24 at 3.01.33 PM (1).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 3.01.33 PM (2).jpeg",
+    "img/WhatsApp Image 2026-04-24 at 3.01.34 PM.jpeg",
+    "img/WhatsApp Image 2026-04-24 at 3.01.34 PM (1).jpeg"
   ];
 
   const header = document.getElementById("mainNav");
@@ -45,7 +54,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const navLinks = Array.from(document.querySelectorAll(".site-nav a"));
   const sections = Array.from(document.querySelectorAll("main section[id]"));
   const galleryRails = document.getElementById("galleryRails");
-  const galleryCount = document.getElementById("galleryCount");
   const lightbox = document.getElementById("galleryLightbox");
   const lightboxImage = document.getElementById("lightboxImage");
   const lightboxCaption = document.getElementById("lightboxCaption");
@@ -92,7 +100,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const railCount = 2;
     const rails = Array.from({ length: railCount }, () => []);
 
-    galleryImages.forEach((path, index) => {
+    // Triple the source so each rail is always densely packed
+    const sourceImages = [...galleryImages, ...galleryImages, ...galleryImages];
+
+    sourceImages.forEach((path, index) => {
       rails[index % railCount].push(path);
     });
 
@@ -104,6 +115,7 @@ document.addEventListener("DOMContentLoaded", () => {
       rail.className = "gallery-rail";
       track.className = `gallery-track${railIndex % 2 === 1 ? " reverse" : ""}`;
 
+      // Duplicate track for seamless infinite scroll
       [...trackImages, ...trackImages].forEach((path, imageIndex) => {
         track.append(createGalleryCard(path, imageIndex));
       });
@@ -112,9 +124,6 @@ document.addEventListener("DOMContentLoaded", () => {
       galleryRails.append(rail);
     });
 
-    if (galleryCount) {
-      galleryCount.textContent = String(galleryImages.length);
-    }
   };
 
   buildGallery();

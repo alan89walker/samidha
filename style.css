@@ -37,7 +37,7 @@ body {
   font-family: "DM Sans", sans-serif;
   color: var(--ink);
   background:
-    radial-gradient(circle at top left, rgba(241, 100, 30, 0.16), transparent 24%),
+    radial-gradient(circle at top left, rgba(149, 222, 32, 0.16), transparent 24%),
     radial-gradient(circle at 80% 20%, rgba(149, 222, 32, 0.16), transparent 18%),
     radial-gradient(circle at bottom right, rgba(123, 166, 187, 0.18), transparent 26%),
     var(--bg);
@@ -152,8 +152,8 @@ select {
 
 .site-nav a:hover,
 .site-nav a.is-active {
-  background: rgba(241, 100, 30, 0.12);
-  color: var(--amber-deep);
+  background: rgba(149, 222, 32, 0.12);
+  color: var(--leaf-deep);
 }
 
 .nav-cta {
@@ -216,7 +216,7 @@ select {
 }
 
 .hero-copy h1 span {
-  color: var(--amber);
+  color: var(--leaf);
 }
 
 .eyebrow,
@@ -229,7 +229,7 @@ select {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.72);
   border: 1px solid rgba(31, 26, 22, 0.06);
-  color: var(--amber-deep);
+  color: var(--leaf-deep);
   font-size: 0.82rem;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -272,14 +272,14 @@ select {
 }
 
 .button-primary {
-  background: var(--amber);
+  background: var(--leaf);
   color: #fff;
-  box-shadow: 0 14px 30px rgba(241, 100, 30, 0.26);
+  box-shadow: 0 14px 30px rgba(149, 222, 32, 0.26);
 }
 
 .button-primary:hover {
-  background: var(--amber-deep);
-  box-shadow: 0 18px 34px rgba(241, 100, 30, 0.34);
+  background: var(--leaf-deep);
+  box-shadow: 0 18px 34px rgba(149, 222, 32, 0.34);
 }
 
 .button-secondary {
@@ -290,6 +290,17 @@ select {
 
 .button-secondary:hover {
   background: rgba(255, 255, 255, 0.68);
+}
+
+.button-leaf {
+  background: var(--leaf);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(149, 222, 32, 0.26);
+}
+
+.button-leaf:hover {
+  background: var(--leaf-deep);
+  box-shadow: 0 18px 34px rgba(149, 222, 32, 0.34);
 }
 
 .button-full {
@@ -337,7 +348,7 @@ select {
   background:
     radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.34), transparent 22%),
     radial-gradient(circle at 20% 20%, rgba(149, 222, 32, 0.12), transparent 24%),
-    radial-gradient(circle at 80% 20%, rgba(241, 100, 30, 0.12), transparent 24%),
+    radial-gradient(circle at 80% 20%, rgba(149, 222, 32, 0.12), transparent 24%),
     radial-gradient(circle at 70% 80%, rgba(123, 166, 187, 0.14), transparent 26%);
   opacity: 0;
   transition: opacity var(--ease);
@@ -561,7 +572,7 @@ select {
 .marquee-track span::after {
   content: "✦";
   margin-left: 28px;
-  color: var(--amber);
+  color: var(--leaf);
 }
 
 .section {
@@ -598,7 +609,7 @@ select {
 .section-dark {
   color: #fff;
   background:
-    radial-gradient(circle at top right, rgba(241, 100, 30, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(149, 222, 32, 0.18), transparent 28%),
     radial-gradient(circle at bottom left, rgba(149, 222, 32, 0.12), transparent 30%),
     linear-gradient(135deg, #171717 0%, #1e2326 48%, #355463 100%);
 }
@@ -758,7 +769,7 @@ select {
 .media-note span {
   display: block;
   margin-bottom: 8px;
-  color: var(--amber-deep);
+  color: var(--leaf-deep);
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -801,8 +812,8 @@ select {
   align-items: center;
   justify-content: center;
   border-radius: 18px;
-  background: rgba(241, 100, 30, 0.14);
-  color: var(--amber-deep);
+  background: rgba(149, 222, 32, 0.14);
+  color: var(--leaf-deep);
   font-size: 1.2rem;
 }
 
@@ -880,9 +891,9 @@ select {
 }
 
 .section-thumb {
-  margin: -8px -8px 18px;
-  height: 138px;
-  border-radius: 20px;
+  margin: -28px -28px 18px;
+  height: 172px;
+  border-radius: 26px 26px 20px 20px;
   overflow: hidden;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
 }
@@ -891,7 +902,20 @@ select {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   transition: transform 0.8s ease;
+}
+
+/* Leadership portrait images — always fully visible, never cropped */
+#founder .section-thumb {
+  height: 260px;
+  background: linear-gradient(160deg, #eef4f8 0%, #f5f8f0 100%);
+}
+
+#founder .section-thumb img {
+  object-fit: contain;
+  object-position: center top;
+  background: linear-gradient(160deg, #eef4f8 0%, #f5f8f0 100%);
 }
 
 .community-card:hover .section-thumb img,
@@ -901,8 +925,9 @@ select {
 }
 
 .section-thumb-dark {
-  margin: -2px -2px 18px;
-  height: 132px;
+  margin: -30px -30px 18px;
+  height: 176px;
+  border-radius: 28px 28px 20px 20px;
 }
 
 .community-card::after {
@@ -910,7 +935,7 @@ select {
   position: absolute;
   inset: auto 0 0;
   height: 4px;
-  background: linear-gradient(90deg, var(--amber), var(--leaf), var(--sky));
+  background: linear-gradient(90deg, var(--leaf), var(--leaf), var(--sky));
   transform: scaleX(0);
   transform-origin: left;
   transition: transform var(--ease);
@@ -959,13 +984,14 @@ select {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
-  margin-bottom: 18px;
+  margin: -18px -18px 18px;
 }
 
 .panel-photo-band img {
   width: 100%;
-  height: 110px;
+  height: 132px;
   object-fit: cover;
+  object-position: center;
   border-radius: 18px;
   transition: transform 0.8s ease;
 }
@@ -1015,7 +1041,7 @@ select {
   right: 12.5%;
   top: 22px;
   height: 2px;
-  background: linear-gradient(90deg, var(--amber), var(--leaf));
+  background: linear-gradient(90deg, var(--leaf), var(--leaf));
   z-index: 0;
 }
 
@@ -1030,7 +1056,7 @@ select {
   height: 44px;
   margin-bottom: 26px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--amber), var(--leaf));
+  background: linear-gradient(135deg, var(--leaf), var(--leaf));
   box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.75);
 }
 
@@ -1058,48 +1084,6 @@ select {
   border: 1px solid rgba(23, 23, 23, 0.06);
   box-shadow: var(--shadow-soft);
   overflow: hidden;
-}
-
-.gallery-overview {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 18px;
-  margin-bottom: 14px;
-  padding: 0 24px;
-}
-
-.gallery-overview p {
-  margin: 0;
-  max-width: 580px;
-  color: var(--muted);
-  line-height: 1.7;
-}
-
-.gallery-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-  border-radius: 999px;
-  background: rgba(241, 100, 30, 0.1);
-  color: var(--amber-deep);
-  font-size: 0.92rem;
-  font-weight: 800;
-  letter-spacing: 0.03em;
-  white-space: nowrap;
-}
-
-.gallery-count {
-  display: inline-grid;
-  place-items: center;
-  min-width: 42px;
-  min-height: 42px;
-  padding: 0 10px;
-  border-radius: 50%;
-  background: var(--amber);
-  color: #fff;
-  box-shadow: 0 12px 28px rgba(241, 100, 30, 0.26);
 }
 
 .gallery-rails {
@@ -1134,8 +1118,8 @@ select {
 
 .gallery-card {
   position: relative;
-  width: clamp(180px, 20vw, 280px);
-  aspect-ratio: 5 / 3;
+  width: clamp(210px, 22vw, 300px);
+  aspect-ratio: 4 / 3;
   border: 0;
   padding: 0;
   border-radius: 20px;
@@ -1145,14 +1129,6 @@ select {
   background: rgba(255, 255, 255, 0.84);
   isolation: isolate;
   transition: transform var(--ease), box-shadow var(--ease);
-}
-
-.gallery-card:nth-child(3n) {
-  aspect-ratio: 4 / 3;
-}
-
-.gallery-card:nth-child(4n) {
-  aspect-ratio: 16 / 10;
 }
 
 .gallery-card:hover,
@@ -1165,6 +1141,7 @@ select {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   transition: transform 0.8s ease;
 }
 
@@ -1590,11 +1567,6 @@ select {
     min-height: 520px;
   }
 
-  .gallery-overview {
-    flex-direction: column;
-    align-items: center;
-  }
-
   .panel-photo-band {
     grid-template-columns: 1fr;
   }
@@ -1707,10 +1679,6 @@ select {
   .gallery-card {
     width: 68vw;
     max-width: 250px;
-  }
-
-  .gallery-overview {
-    padding: 0 18px;
   }
 
   .gallery-lightbox {
